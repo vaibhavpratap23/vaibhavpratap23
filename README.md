@@ -46,6 +46,7 @@
 ## 💼 Experience
 
 ### **AI and Machine Learning Intern — Tata Motors** *(May 2025 – July 2025 | Jamshedpur)*
+🔗 [**GitHub Repository**](https://github.com/vaibhavpratap23/Engine_Testing_Elimination) | 🌐 [**Live Demo**](https://engine-testing-predictor.onrender.com)
 - Engineered and deployed a predictive machine learning model using **Random Forest** and **SVM** to evaluate engine quality and performance, improving prediction accuracy by **98%**.
 - Built and maintained a **Python & Flask** backend to serve model predictions through a **RESTful API** for real-time failure risk analysis.
 - Developed a responsive frontend using **HTML, CSS, and JavaScript** for parameter input and result visualization.
@@ -54,32 +55,25 @@
 
 ## 🚀 Featured Projects
 
-### 🔹 [AI-Based Inventory Management System for Perishable Goods](https://github.com/vaibhavpratap23/PASTE_INVENTORY_REPO_NAME)
+### 🔹 AI-Based Inventory Management System for Perishable Goods
 - End-to-end inventory platform built with **React.js**, **Node.js**, **Express.js**, **Flask**, **MongoDB**, and **Machine Learning**.
 - Integrated a **Flask RESTful API** for real-time image classification to optimize stock levels and reduce spoilage.
 - Designed a dynamic, responsive UI for live inventory tracking.
 
-### 🔹 [GigFinder — Full-Stack Java & React Application](https://github.com/vaibhavpratap23/PASTE_GIGFINDER_REPO_NAME)
+### 🔹 [GigFinder — Full-Stack Java & React Application](https://github.com/vaibhavpratap23/MinorProject_RuralServices)
 - Scalable full-stack web app built with **React.js**, **Vite**, **TypeScript**, **TailwindCSS**, **Java Spring Boot**, and **PostgreSQL**.
 - Built a modular, responsive frontend with TypeScript and TailwindCSS alongside a Spring Boot backend handling business logic, RESTful APIs, authentication, and PostgreSQL persistence.
 
-### 🔹 [Cultivate Culture — Skill Development & Cultural Exchange Platform](https://github.com/vaibhavpratap23/PASTE_CULTIVATE_CULTURE_REPO_NAME)
+### 🔹 [Cultivate Culture — Skill Development & Cultural Exchange Platform](https://github.com/vaibhavpratap23/cultivate_culture_new)
 - Full-stack web application built with **HTML, CSS, and JavaScript** focused on skill development and cultural exchange with a responsive, mobile-friendly UI.
 
 ---
 
 ## 📜 Certifications & Education
 
-- **Certifications:** Full Stack Web Development • Core Java • Oracle • Spring Boot
+- **Certifications:** [Full Stack Web Development](https://drive.google.com/file/d/1cn0ddIITft2epdYf_fHESHQArHPv0s2E/view) • [Core Java](https://drive.google.com/file/d/1C4F3Rah6VwZETfQqsOIgcL967RM_1rEC/view) • [Oracle](https://drive.google.com/file/d/1IvEM6uu88fa-hKTA_Gl_6metRE7qpKFD/view) • [Spring Boot](https://drive.google.com/file/d/1xm2ruBkQIkX5ysVB7luUJTMqnxMtKx4p/view)
 - **Education:**
   - **Birla Institute of Technology, Mesra** — B.Tech in CSE (Graduated August 2026) | GPA: 7.1
   - **Motilal Nehru Public School** — Class XII Science (2020–2022): 84% • Class X Science (2019–2020): 88%
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vaibhavpratap23&show_icons=true&theme=tokyonight" alt="Vaibhav's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhavpratap23&theme=tokyonight" alt="Vaibhav's GitHub Streak" />
-</p>
