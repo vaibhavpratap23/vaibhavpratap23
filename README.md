@@ -2,14 +2,14 @@
 <h3 align="center">B.Tech CSE Graduate @ BIT Mesra | Full-Stack Developer & ML Enthusiast</h3>
 
 <p align="center">
-  <img src="(https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdThudmkyZndnZHowMDhtMzhwdWx0OGF6eWw3enI3MjRvNmw1Y3dxcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sYUbMOXU0z3YMo7VSI/giphy.gif)" alt="Vaibhav Pratap Profile GIF" width="520" />
+  <img src="./gif1.gif" alt="Vaibhav Pratap Profile GIF" width="520" />
 </p>
 
 <p align="center">
   <a href="https://github.com/vaibhavpratap23">
     <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="github logo" />
   </a>
-  <a href="https://www.linkedin.com/in/PASTE_YOUR_LINKEDIN_HANDLE">
+  <a href="https://www.linkedin.com/in/vaibhavpratap14/">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
   <a href="mailto:pratapvaibhav23@gmail.com">
