@@ -2,7 +2,7 @@
 <h3 align="center">B.Tech CSE Graduate @ BIT Mesra | Full-Stack Developer & ML Enthusiast</h3>
 
 <p align="center">
-  <img src="./gif2.gif" alt="Vaibhav Pratap Profile GIF" width="200" />
+  <img src="./gif3.gif" alt="Vaibhav Pratap Profile GIF" width="200" />
 </p>
 
 <p align="center">
